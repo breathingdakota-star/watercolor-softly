@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watercolor, Softly — Gentle Guided Painting Sessions</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.7;
+            color: #3a3a3a;
+            background: #fdfbf7;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            background: linear-gradient(135deg, #e8f4f8 0%, #f5e8e4 100%);
+        }
+
+        h1 {
+            font-size: 2.5em;
+            color: #4a7c8c;
+            margin-bottom: 20px;
+            font-weight: normal;
+            letter-spacing: 1px;
+        }
+
+        .tagline {
+            font-size: 1.3em;
+            color: #6b6b6b;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+
+        .intro {
+            background: white;
+            padding: 40px;
+            margin: -30px auto 40px;
+            max-width: 700px;
+            border-radius: 8px;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+        }
+
+        .intro p {
+            font-size: 1.1em;
+            margin-bottom: 15px;
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        h2 {
+            font-size: 1.8em;
+            color: #4a7c8c;
+            margin-bottom: 20px;
+            font-weight: normal;
+            border-bottom: 2px solid #e8f4f8;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            font-size: 1.3em;
+            color: #6b8e9f;
+            margin: 25px 0 15px;
+            font-weight: normal;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            padding: 10px 0 10px 30px;
+            position: relative;
+            line-height: 1.6;
+        }
+
+        ul li:before {
+            content: "•";
+            color: #d4a5a5;
+            font-size: 1.5em;
+            position: absolute;
+            left: 0;
+            top: 5px;
+        }
+
+        .session-flow {
+            background: #faf7f4;
+            padding: 25px;
+            border-radius: 6px;
+            margin: 20px 0;
+        }
+
+        .session-flow li {
+            margin-bottom: 12px;
+        }
+
+        .pricing-box {
+            background: #e8f4f8;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 25px 0;
+            text-align: center;
+        }
+
+        .pricing-box p {
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-size: 1.8em;
+            color: #4a7c8c;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        .small-text {
+            font-size: 0.95em;
+            color: #7a7a7a;
+            font-style: italic;
+        }
+
+        .supplies-grid {
+            background: white;
+            padding: 25px;
+            border-radius: 6px;
+            border: 1px solid #e8e8e8;
+            margin: 20px 0;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #d4a5a5;
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.1em;
+            margin: 20px 0;
+            transition: background 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background: #c49090;
+        }
+
+        .gentle-note {
+            background: #fef9f5;
+            border-left: 4px solid #d4a5a5;
+            padding: 20px 25px;
+            margin: 25px 0;
+            font-style: italic;
+        }
+
+        .schedule-item {
+            background: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 6px;
+            border-left: 4px solid #6b8e9f;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #8a8a8a;
+            font-size: 0.9em;
+            border-top: 1px solid #e8e8e8;
+            margin-top: 60px;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2em;
+            }
+            
+            .tagline {
+                font-size: 1.1em;
+            }
+
+            .intro {
+                padding: 25px;
+            }
+
+            .container {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Watercolor, Softly</h1>
+        <p class="tagline">An hour to breathe, paint, and feel</p>
+    </header>
+
+    <div class="container">
+        <div class="intro">
+            <p><strong>Watercolor, Softly</strong> is a gentle, one-hour pause in your week. We don't chase perfect paintings—we practice presence.</p>
+            <p>Bring a small set of paints, a few sheets of paper, and yourself. I'll guide you through simple rounds that make space for breath, color, and whatever you're carrying.</p>
+            <p><strong>Beginners welcome. Camera optional. Pay-what-feels-good.</strong></p>
+        </div>
+
+        <section id="what-to-expect">
+            <h2>What to Expect</h2>
+            <p>Each 60-minute session is a gentle journey through watercolor basics, designed for presence over perfection. We paint 3–4 small pieces at once, using water, color, and breath to explore mood and feeling.</p>
+            
+            <div class="session-flow">
+                <ul>
+                    <li><strong>Arrival (5 min):</strong> Camera optional. Two breaths, shoulder and neck release. State an intention if you'd like.</li>
+                    <li><strong>Method demo (10 min):</strong> Water and flow basics, the "four-at-once" approach, color mixing, and knowing when to stop.</li>
+                    <li><strong>Guided rounds (30 min):</strong> We move through three gentle rounds—mapping the weather inside, working with edges and pauses, adding a little contrast.</li>
+                    <li><strong>Gentle share (10 min):</strong> Hold up a favorite tile if you want. Optional journal prompts. No critique, just presence.</li>
+                    <li><strong>Close (5 min):</strong> Title one piece, date it, take one breath. Done. You're invited back anytime.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="who">
+            <h2>Who This Is For</h2>
+            <p>Anyone craving a quiet hour to be with themselves—especially during winter. Perfect if you're feeling stuck, overwhelmed, or just need a gentle creative practice.</p>
+            <p>Suitable for solo participants, friends painting together, or parent and child (ages 6+). No art experience needed. If you can hold a brush and are curious about slowing down, you belong here.</p>
+        </section>
+
+        <section id="supplies">
+            <h2>What You'll Need</h2>
+            <p class="small-text">A simple shopping list—no kit required. Most items available at craft stores or online.</p>
+            
+            <div class="supplies-grid">
+                <ul>
+                    <li><strong>Paper:</strong> 5–10 small sheets of watercolor paper (4×6" or 5×7"), 100% cotton if possible, or tear larger pads into small pieces</li>
+                    <li><strong>Brushes:</strong> One medium round (#6–#8) and one large round or mop brush</li>
+                    <li><strong>Paints:</strong> A basic watercolor pan set—primary yellow, cool and warm reds, cool and warm blues work great (any student set is fine)</li>
+                    <li><strong>Water:</strong> Two cups or jars</li>
+                    <li><strong>Nice-to-have:</strong> Masking tape, paper towel or tissue, white crayon, table salt, a black fineliner, cardboard to tape your paper to, plastic table cover</li>
+                </ul>
+            </div>
+            
+            <p class="small-text">You'll receive a complete supply list in your confirmation email. Set aside 10–15 minutes before class to set up your space.</p>
+        </section>
+
+        <section id="schedule">
+            <h2>Schedule & Pricing</h2>
+            
+            <div class="schedule-item">
+                <h3>Weekly Drop-In Sessions</h3>
+                <p><strong>Wednesdays, 7–8 pm CT</strong><br>
+                January through March<br>
+                60 minutes via Zoom</p>
+            </div>
+
+            <div class="schedule-item">
+                <h3>First-Timers Workshop</h3>
+                <p><strong>Select Saturdays, 10–11:30 am CT</strong><br>
+                90 minutes with a slower on-ramp<br>
+                Includes "how to choose supplies" segment</p>
+            </div>
+
+            <div class="schedule-item">
+                <h3>Parent + Child Saturday</h3>
+                <p><strong>Monthly, 11 am–12 pm CT</strong><br>
+                Ages 6+, shared supplies<br>
+                Softer pacing, playful prompts</p>
+            </div>
+
+            <div class="pricing-box">
+                <p><strong>Pay-What-Feels-Good Pricing</strong></p>
+                <p class="price">Suggested $25–$35</p>
+                <p class="small-text">Scholarships and $0 options always available. No questions asked.</p>
+                <a href="#register" class="cta-button">Save Your Spot</a>
+            </div>
+        </section>
+
+        <section id="accessibility">
+            <h2>Accessibility & Safety</h2>
+            <div class="gentle-note">
+                <p><strong>This is a trauma-aware space.</strong> Camera optional. Chat open. "Pass" is always allowed. I model non-fixing language and invite gentle body checks at transitions. You won't be asked to share anything you're not ready to share.</p>
+            </div>
+            <ul>
+                <li>Camera on or off—your choice, always</li>
+                <li>Quiet room suggested but not required</li>
+                <li>Step away anytime without explanation</li>
+                <li>All reflective prompts are opt-in</li>
+                <li>No critique or fixing—just witnessing</li>
+            </ul>
+        </section>
+
+        <section id="organizations">
+            <h2>For Organizations & Groups</h2>
+            <p>I offer private sessions for workplace wellness programs, grief support centers, caregiver communities, and HR benefits groups. Sessions stay remote (Zoom), and your team distributes the supply list. This keeps things accessible while honoring everyone's capacity.</p>
+            <p><strong>Organizational sessions:</strong> $300–$600 per 60-minute session, depending on group size and needs.</p>
+            <p class="small-text">Email to discuss custom sessions for your community.</p>
+        </section>
+
+        <section id="about">
+            <h2>About Annette</h2>
+            <p>I came to watercolor during a difficult season when I needed something gentle, portable, and forgiving. What started as a personal practice became a way to hold space for others—a way to be together in the quiet work of feeling and making.</p>
+            <p>I've taught ages 5 to 75, always with the same approach: process over product, presence over perfection. I believe making small, imperfect things can unlock bigger truths. Sometimes painting opens a door to writing, to poetry, to simply being more present in your own life.</p>
+            <p>This class is my way of sharing what helped me. I hope it helps you too.</p>
+        </section>
+
+        <div style="text-align: center; margin: 60px 0;">
+            <a href="#register" class="cta-button">Join the Next Session</a>
+            <p class="small-text" style="margin-top: 20px;">Questions? Email: hello@annette[yourdomain].com</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Watercolor, Softly © 2025 • All sessions via Zoom • Camera optional, hearts welcome</p>
+    </footer>
+</body>
+</html>
